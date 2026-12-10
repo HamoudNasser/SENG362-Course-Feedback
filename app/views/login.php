@@ -1,6 +1,6 @@
 <div class="login-grid">
   <section class="intro"><p class="eyebrow">Course feedback</p>
-    <h1>Your course<br>notebook.</h1>
+    <h1>Your course <br>notebook.</h1>
     <p>Record what worked in class and what could improve. Revisit your feedback throughout the term.</p>
     <div class="notebook" aria-hidden="true"><div class="sheet"><span></span><i></i><i></i><i></i></div></div>
   </section>

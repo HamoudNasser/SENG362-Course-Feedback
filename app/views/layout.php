@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use Course Notes to record, review and update feedback on your university courses.">
   <title><?= e($heading) ?> · Course Notes</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/forms.js" defer></script>
